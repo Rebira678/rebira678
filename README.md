@@ -87,7 +87,7 @@ Audited 350+ LLM reasoning traces across Go, Python, Rust, and TypeScript, and b
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" height="165" /></a>
 
 <br/><br/>
-[![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=rebira678&show_icons=true)](https://github.com/an   
+[![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=rebira678&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 <img src="https://github-readme-stats-bqk2.vercel.app/api/top-langs/?username=rebira678&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" height="165" />
 
 </div>
